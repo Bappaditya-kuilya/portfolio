@@ -11,36 +11,37 @@ const resumeHighlights = [
     icon: BookOpen,
     title: "Education",
     items: [
-      "B.Tech CSE — UEM Kolkata",
+      "B.Tech CSE — UEM Kolkata (2024–2028)",
       "CGPA: 8.11 / 10",
-      "Focus: AI/ML Systems",
+      "Coursework: DSA, OOP, DBMS, OS",
     ],
   },
   {
     icon: Code,
     title: "Technical Stack",
     items: [
-      "Python, JavaScript, React",
-      "TensorFlow, LLM APIs",
-      "Docker, Git, Linux",
+      "Python, Go, Rust, Java, C, SQL",
+      "FastAPI, Axum, PostgreSQL, Qdrant",
+      "Linux eBPF, LangGraph, MCP, RAG",
     ],
   },
   {
     icon: Briefcase,
     title: "Projects",
     items: [
-      "AI Systems — Workflow Automation",
-      "Security Tooling — Root Analysis",
-      "LLM Utilities — Token Optimization",
+      "aks — eBPF runtime security for AI agents",
+      "ScopeGate — least-privilege MCP gateway",
+      "RegWatch — regulatory intelligence for MSMEs",
+      "Peek — end-to-end encrypted file transfer",
     ],
   },
   {
     icon: Trophy,
     title: "Achievements",
     items: [
-      "Hackathon Winner",
-      "160+ LeetCode Problems",
-      "Open Source Contributor",
+      "HackSnippet 4.0 AI/ML Track Winner (2026)",
+      "Hacktoberfest Hack Day First Prize ×2 (2026)",
+      "230+ LeetCode problems solved",
     ],
   },
 ];
@@ -147,14 +148,14 @@ export default function Resume() {
                     Bappaditya Kuilya
                   </h3>
                   <p className="font-inter text-foreground-muted">
-                    AI Systems Engineer • Full Stack Developer
+                    Backend Engineering & AI Infrastructure
                   </p>
                 </div>
 
                 <div className="h-px w-32 mx-auto bg-sakura/20" />
 
                 <p className="font-cormorant text-lg text-foreground-dim italic max-w-md mx-auto">
-                  "Building systems with Python, React, and LLM APIs."
+                  "Building backend systems and AI infrastructure in Go, Rust, Python, and Linux eBPF."
                 </p>
 
                 {/* Actions */}
@@ -186,9 +187,9 @@ export default function Resume() {
             {/* Quick Stats */}
             <div className="grid grid-cols-3 gap-2 sm:gap-4">
               {[
-                { label: "Years", value: "3+" },
-                { label: "Projects", value: "10+" },
-                { label: "Skills", value: "12+" },
+                { label: "Projects", value: "4" },
+                { label: "Hackathon Awards", value: "3" },
+                { label: "LeetCode", value: "230+" },
               ].map((stat) => (
                 <m.div
                   key={stat.label}

@@ -18,26 +18,26 @@ import {
 
 const skills = [
   { name: "Python", level: 95, category: "Language", color: "#ff7eb6", icon: Terminal, accent: "sakura" },
-  { name: "JavaScript", level: 90, category: "Language", color: "#e8d7b9", icon: Code, accent: "champagne" },
-  { name: "React", level: 88, category: "Frontend", color: "#9fb3c8", icon: Stack, accent: "steel" },
-  { name: "Node.js", level: 85, category: "Backend", color: "#f4b6d2", icon: HardDrives, accent: "sakura" },
-  { name: "TensorFlow", level: 82, category: "AI/ML", color: "#e8d7b9", icon: Brain, accent: "champagne" },
-  { name: "LLM APIs", level: 90, category: "AI/ML", color: "#ff7eb6", icon: Cpu, accent: "sakura" },
-  { name: "Docker", level: 78, category: "DevOps", color: "#9fb3c8", icon: HardDrives, accent: "steel" },
-  { name: "Git", level: 92, category: "Tools", color: "#f4b6d2", icon: GitBranch, accent: "sakura" },
-  { name: "Streamlit", level: 85, category: "Tools", color: "#e8d7b9", icon: Sparkle, accent: "champagne" },
-  { name: "SQL", level: 80, category: "Database", color: "#9fb3c8", icon: Database, accent: "steel" },
-  { name: "Linux", level: 88, category: "System", color: "#ff7eb6", icon: Terminal, accent: "sakura" },
-  { name: "DSA", level: 85, category: "Core", color: "#e8d7b9", icon: ShieldCheck, accent: "champagne" },
+  { name: "Go", level: 90, category: "Language", color: "#e8d7b9", icon: Code, accent: "champagne" },
+  { name: "Rust", level: 85, category: "Language", color: "#9fb3c8", icon: ShieldCheck, accent: "steel" },
+  { name: "FastAPI", level: 90, category: "Backend", color: "#f4b6d2", icon: HardDrives, accent: "sakura" },
+  { name: "Axum", level: 84, category: "Backend", color: "#e8d7b9", icon: Stack, accent: "champagne" },
+  { name: "MCP", level: 88, category: "AI/ML", color: "#ff7eb6", icon: Cpu, accent: "sakura" },
+  { name: "LangGraph & RAG", level: 90, category: "AI/ML", color: "#9fb3c8", icon: Brain, accent: "steel" },
+  { name: "React", level: 88, category: "Frontend", color: "#f4b6d2", icon: Sparkle, accent: "sakura" },
+  { name: "PostgreSQL", level: 85, category: "Database", color: "#e8d7b9", icon: Database, accent: "champagne" },
+  { name: "Linux / eBPF", level: 88, category: "System", color: "#ff7eb6", icon: Terminal, accent: "sakura" },
+  { name: "Docker", level: 80, category: "DevOps", color: "#9fb3c8", icon: HardDrives, accent: "steel" },
+  { name: "Git & GitHub Actions", level: 92, category: "Tools", color: "#f4b6d2", icon: GitBranch, accent: "sakura" },
 ];
 
-const categories = ["All", "Language", "Frontend", "Backend", "AI/ML", "DevOps", "Tools", "Database", "System", "Core"];
+const categories = ["All", "Language", "Frontend", "Backend", "AI/ML", "DevOps", "Tools", "Database", "System"];
 
 const stats = [
   { value: "8.11", label: "CGPA", detail: "academic precision", icon: Trophy },
-  { value: "Winner", label: "Hackathon", detail: "rapid execution", icon: Sparkle },
-  { value: "160+", label: "LeetCode", detail: "problem solving", icon: Code },
-  { value: "AI", label: "Systems Builder", detail: "automation focus", icon: Brain },
+  { value: "3×", label: "Hackathon Awards", detail: "HackSnippet + Hacktoberfest ×2", icon: Sparkle },
+  { value: "230+", label: "LeetCode", detail: "problem solving", icon: Code },
+  { value: "4", label: "Public Projects", detail: "backend & AI infrastructure", icon: Brain },
 ];
 
 function getAccentClass(accent: string) {

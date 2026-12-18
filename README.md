@@ -1,8 +1,8 @@
 # Bappaditya Kuilya
 
-**AI Systems Engineer**
+**Backend Engineering and AI Infrastructure**
 
-I build intelligent systems with Python, modern web stacks, and large language models — combining technical precision with a sense of craft. Currently focused on AI-driven automation, LLM tooling, and full-stack products that solve real problems.
+B.Tech. Computer Science and Engineering, 2028 expected (UEM Kolkata, CGPA 8.11/10). I build backend systems and AI infrastructure — security and orchestration software in Go, Rust, and Linux eBPF, alongside Python-based regulatory intelligence and LLM applications.
 
 - **Portfolio:** [bappadityakuilya.is-a.dev](https://bappadityakuilya.is-a.dev)
 - **GitHub:** [github.com/Bappaditya-kuilya](https://github.com/Bappaditya-kuilya)
@@ -13,70 +13,61 @@ I build intelligent systems with Python, modern web stacks, and large language m
 
 # About Me
 
-I'm a Computer Science Engineering student at the University of Engineering & Management, Kolkata, specializing in AI systems, automation, and LLM engineering. I care about writing clean, intentional code and shipping scalable products that actually make a difference.
-
-My work sits at the intersection of machine learning and product engineering — from building AI workflows and LLM-powered applications to designing end-to-end web experiences. I'm based in Kolkata, India, and I'm open to opportunities and collaborations.
+I'm a Computer Science undergraduate at the University of Engineering & Management, Kolkata (B.Tech CSE, 2028 expected), building backend systems and AI infrastructure. I develop security and orchestration software in Go, Rust, and Linux eBPF, alongside Python-based regulatory intelligence and LLM applications — 4 public projects spanning kernel-level runtime controls, MCP access governance, version-aware retrieval, and encrypted browser-to-browser transfer, plus 3 hackathon awards.
 
 - **Location:** Kolkata, India
-- **Education:** B.Tech, Computer Science Engineering — UEM Kolkata (2024–2028)
-- **Focus:** AI Systems · Intelligent Automation · LLM Engineering
+- **Education:** B.Tech, Computer Science Engineering — UEM Kolkata (2024–2028), CGPA 8.11/10
+- **Focus:** Backend Engineering · AI Infrastructure · Linux eBPF · MCP · RAG
 - **Languages:** English, Bengali (Hindi — conversational)
 
 ---
 
 # What I Build
 
-- **AI Applications** — LLM-powered tools and intelligent automation built with Python and modern model APIs.
-- **Full-Stack Products** — End-to-end web applications across frontend, backend, APIs, and deployment.
-- **Developer Tools** — Utilities that help engineers work smarter with language models and workflows.
-- **AI Agents & LLM Tooling** — Agent design, prompt optimization, and token/cost efficiency.
-- **Open Source Software** — Contributing to AI/ML projects and sharing reusable tooling on GitHub.
+- **Backend Systems** — APIs and services in Go, Rust, and Python (FastAPI, Axum, PostgreSQL, SQLite, Qdrant).
+- **AI Infrastructure & Security** — eBPF LSM runtime controls for AI agents and least-privilege MCP gateways.
+- **Regulatory Intelligence** — Version-aware RAG over GST, MCA, and FSSAI sources with LangGraph workflows.
+- **Encrypted Web Tools** — Account-free, end-to-end encrypted browser-to-browser transfer (WebRTC, Cloudflare Workers).
 
 ---
 
 # Featured Projects
 
-My strongest work lives on GitHub and is surfaced automatically in the portfolio's live project gallery, which pulls my public repositories and contribution activity in real time.
+My strongest work lives on GitHub and is surfaced automatically in the portfolio's live project gallery, which pulls my public repositories and contribution activity in real time. Featured projects from my resume:
+
+- **[aks](https://github.com/Bappaditya-kuilya/AgentKernelShield)** — eBPF runtime security for AI agents (Go, C, eBPF LSM, Linux): kernel-level ALLOW/BLOCK decisions for Claude Code, Gemini CLI, and Ollama against YAML policy profiles.
+- **[ScopeGate](https://github.com/Bappaditya-kuilya/ScopeGate)** — Least-privilege MCP security gateway (Rust, Axum, SQLite WAL, MCP, Ratatui): task-scoped tokens, fail-closed policy checks, and approval workflows.
+- **[RegWatch](https://github.com/Bappaditya-kuilya/RegWatch)** — Agentic regulatory intelligence (Python, LangGraph, FastAPI, Streamlit, Qdrant, Groq): version-aware tracking for Indian MSMEs covering GST, MCA, and FSSAI.
+- **[Peek](https://github.com/Bappaditya-kuilya/Peek)** — End-to-end encrypted file transfer (React, WebRTC, Web Crypto API, Cloudflare Workers): account-free browser transfer with QR pairing.
 
 - **GitHub** — [github.com/Bappaditya-kuilya](https://github.com/Bappaditya-kuilya): public repositories, stars, and a 12-month contribution calendar.
 - **Portfolio Gallery** — [bappadityakuilya.is-a.dev/#projects](https://bappadityakuilya.is-a.dev/#projects): curated case studies and live project showcase.
-
-Themes that run through my projects: AI workflow automation, LLM optimization tooling, security tooling, and polished full-stack products.
 
 ---
 
 # Tech Stack
 
-**Languages**
-Python · JavaScript · TypeScript
+**Programming**
+Python · Go · Rust · Java · JavaScript · C · SQL
 
-**Frontend**
-React · Next.js · Tailwind CSS · Framer Motion
+**Backend and Data**
+FastAPI · Axum · REST APIs · Pydantic · PostgreSQL · SQLite · Qdrant
 
-**Backend**
-Node.js
+**AI and Agents**
+LLM APIs (Groq, Cohere, Gemini) · LangGraph · RAG · MCP · Multi-agent systems · Semantic retrieval
 
-**AI / ML**
-TensorFlow · LLM APIs · Streamlit
-
-**Databases**
-SQL
-
-**Cloud & DevOps**
-Vercel · Docker · Git · Linux
-
-**Developer Tools**
-ESLint · clsx · tailwind-merge
+**Systems and Tools**
+Linux · eBPF · Docker · Git · GitHub Actions · Cloudflare Workers · React · Node.js · Streamlit · WebRTC
 
 ---
 
 # Experience & Achievements
 
-- **Hackathon Winner** (2026) — rapid execution and end-to-end product building under constraints.
-- **Open Source Contributor** (2026–present) — building and contributing AI/ML tooling for the developer community.
-- **B.Tech, Computer Science Engineering** — University of Engineering & Management, Kolkata · CGPA 8.11.
-- **160+ LeetCode** problems solved — consistent data structures and algorithms practice.
-- **Self-directed AI Systems Engineer** (2024–present) — deep work in Python, TensorFlow, and LLM APIs.
+- **Python with AI Intern — EWB Courses** (October 2026, 1 month) — completed the internship and assigned real-world project; certificate issued 16 October 2026 (AICTE National Internship Portal).
+- **HackSnippet 4.0, AI/ML Track Winner** (UEM Kolkata, February 2026) — selected among 20 finalists from 700 applicants.
+- **First Prize, Hacktoberfest Hack Day** — Aliah University (October 2026) and GRID Community, Haldia (October 2026).
+- **B.Tech, Computer Science Engineering** — University of Engineering & Management, Kolkata (2024–2028 expected) · CGPA 8.11/10.
+- **230+ LeetCode** problems solved.
 
 ---
 

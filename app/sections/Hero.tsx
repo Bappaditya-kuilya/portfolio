@@ -91,7 +91,7 @@ export default function Hero() {
               className="space-y-2"
             >
               <h1 className="sr-only">
-                Bappaditya Kuilya — AI Systems Engineer
+                Bappaditya Kuilya — Backend Engineering and AI Infrastructure
               </h1>
               <span className="block font-cinzel text-[clamp(2.2rem,7vw,5rem)] md:text-[clamp(4rem,9vw,8rem)] lg:text-[clamp(5rem,10vw,9rem)] text-foreground leading-[0.88] tracking-[-0.03em]" aria-hidden="true">
                 Elegance
@@ -111,7 +111,7 @@ export default function Hero() {
               transition={{ duration: 1, delay: 0.6 }}
               className="font-cormorant text-xl md:text-2xl text-foreground-dim italic max-w-lg leading-relaxed"
             >
-              AI Systems Engineer crafting intelligent solutions with precision, purpose, and a touch of soul.
+              Backend Engineering & AI Infrastructure — building security and orchestration software in Go, Rust, Python, and Linux eBPF.
             </m.p>
 
             {/* Divider */}

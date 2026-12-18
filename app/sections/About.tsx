@@ -21,8 +21,8 @@ const infoCards = [
   {
     icon: Target,
     label: "Focus",
-    value: "AI Systems",
-    description: "Intelligent automation & LLM engineering",
+    value: "Backend & AI Infra",
+    description: "Go, Rust, Python & Linux eBPF systems",
   },
   {
     icon: Pulse,
@@ -33,8 +33,8 @@ const infoCards = [
   {
     icon: Heart,
     label: "Interests",
-    value: "ML Research",
-    description: "Deep learning, NLP, System design",
+    value: "Systems Security",
+    description: "eBPF runtime controls, MCP, RAG & multi-agent systems",
   },
   {
     icon: Translate,
@@ -121,8 +121,9 @@ export default function About() {
           >
             <div className="glass-card rounded-xl p-8">
               <p className="font-inter text-foreground-dim leading-relaxed text-lg mb-6">
-                I&apos;m Bappaditya Kuilya, a CS engineering student at UEM Kolkata. I build AI systems, 
-                automation tools, and web apps — mostly in Python and TypeScript.
+                I&apos;m Bappaditya Kuilya, a CS engineering student at UEM Kolkata (B.Tech CSE, 2028).
+                I build backend systems and AI infrastructure — security and orchestration software
+                in Go, Rust, and Linux eBPF, alongside Python-based regulatory intelligence and LLM applications.
               </p>
               <p className="font-inter text-foreground-muted leading-relaxed mb-6">
                 I care about clean code and scalable architecture. Every line should earn its place. 
@@ -134,7 +135,7 @@ export default function About() {
                 </div>
                 <div>
                   <p className="font-cormorant text-lg text-foreground italic">Bappaditya Kuilya</p>
-                  <p className="font-inter text-xs text-foreground-muted">AI Systems Engineer</p>
+                  <p className="font-inter text-xs text-foreground-muted">Backend Engineering & AI Infrastructure</p>
                 </div>
               </div>
             </div>

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Bappaditya Kuilya — AI Systems Engineer";
+export const alt = "Bappaditya Kuilya — Backend Engineering & AI Infrastructure";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,13 +28,13 @@ export default function OpengraphImage() {
             alignItems: "center",
             gap: "16px",
             color: "#ff7eb6",
-            fontSize: 26,
-            letterSpacing: "0.3em",
+            fontSize: 24,
+            letterSpacing: "0.18em",
             textTransform: "uppercase",
           }}
         >
           <div style={{ width: 60, height: 1, background: "rgba(255,126,182,0.5)" }} />
-          AI Systems Engineer
+          Backend Engineering & AI Infrastructure
         </div>
 
         <div
